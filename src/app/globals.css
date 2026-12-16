@@ -2,6 +2,22 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  color-scheme: light dark;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]),
+html.dark {
+  color-scheme: dark;
+  background-color: #0b0e14;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]),
+html:not(.dark) {
+  color-scheme: light;
+  background-color: #f5f4f2;
+}
+
 @layer base {
   * {
     border-radius: 0 !important;
@@ -12,15 +28,28 @@
   }
   
   body {
+    background-color: #f5f4f2;
     background-image: url('/bg.webp');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
+    transition: background-color 0.3s ease;
+  }
+
+  html.dark body {
+    background-color: #0b0e14;
+    background-image: url('/dark-bg.png');
   }
 }
 
 @layer utilities {
+  .winter-apple-pill,
+  .winter-apple-track,
+  .winter-apple-thumb {
+    border-radius: 9999px !important;
+  }
+
   .text-balance {
     text-wrap: balance;
   }
@@ -47,7 +76,8 @@
     width: 100%;
     text-align: center;
     padding-top: 2rem;
-    
+    padding-left: 5.5rem;
+    padding-right: 5.5rem;
     padding-bottom: 1rem;
     font-size: 1.2rem;
     font-style: italic;
@@ -55,6 +85,13 @@
     letter-spacing: 0.05em;
     color: rgba(55, 65, 81, 0.7);
     transition: opacity 0.3s ease, color 0.3s ease;
+  }
+
+  @media (min-width: 640px) {
+    .quote-banner {
+      padding-left: 9.5rem;
+      padding-right: 9.5rem;
+    }
   }
 
   .quote-banner:hover {

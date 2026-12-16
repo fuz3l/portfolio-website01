@@ -6,7 +6,7 @@ import Image from 'next/image';
 
 export default function About() {
   return (
-    <div className="bg-white/40 dark:bg-gray-900/40 text-black dark:text-white min-h-screen flex flex-col justify-between transition-colors duration-200">
+    <div className="bg-white/40 dark:bg-[#0b0e14]/35 text-black dark:text-white min-h-screen flex flex-col justify-between transition-colors duration-200">
       {/* Top link */}
       <BackToHome />
 
@@ -31,7 +31,7 @@ export default function About() {
             </div>
           </div>
 
-          <div className="bg-white border border-black/10 dark:bg-gray-800 p-6 md:p-8 rounded-lg mb-8 shadow-sm">
+          <div className="bg-white/95 border border-black/10 dark:bg-[#111622]/85 dark:border-white/10 backdrop-blur-md p-6 md:p-8 rounded-lg mb-8 shadow-sm">
             <div className="space-y-6 text-lg leading-relaxed">
               <p>
                 Hello! I'm Fuzail, A software developer.
@@ -53,27 +53,27 @@ export default function About() {
           <div className="mb-8">
             <h2 className="text-2xl font-bold mb-4">Skills</h2>
             <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-              <div className="bg-white border border-black/10 dark:bg-gray-800 p-4 rounded-lg">
+              <div className="bg-white/95 border border-black/10 dark:bg-[#111622]/85 dark:border-white/10 backdrop-blur-md p-4 rounded-lg">
                 <h3 className="font-semibold mb-2">Frontend</h3>
                 <p className="text-sm text-gray-600 dark:text-gray-400">React, Next.js, JavaScript, Tailwind CSS, Bootstrap</p>
               </div>
-              <div className="bg-white border border-black/10 dark:bg-gray-800 p-4 rounded-lg">
+              <div className="bg-white/95 border border-black/10 dark:bg-[#111622]/85 dark:border-white/10 backdrop-blur-md p-4 rounded-lg">
                 <h3 className="font-semibold mb-2">Backend</h3>
                 <p className="text-sm text-gray-600 dark:text-gray-400">Node.js, Express, Python, Firebase</p>
               </div>
-              <div className="bg-white border border-black/10 dark:bg-gray-800 p-4 rounded-lg">
+              <div className="bg-white/95 border border-black/10 dark:bg-[#111622]/85 dark:border-white/10 backdrop-blur-md p-4 rounded-lg">
                 <h3 className="font-semibold mb-2">Database</h3>
                 <p className="text-sm text-gray-600 dark:text-gray-400">MySQL, PostgreSQL, Firebase Firestore</p>
               </div>
-              <div className="bg-white border border-black/10 dark:bg-gray-800 p-4 rounded-lg">
+              <div className="bg-white/95 border border-black/10 dark:bg-[#111622]/85 dark:border-white/10 backdrop-blur-md p-4 rounded-lg">
                 <h3 className="font-semibold mb-2">Tools</h3>
                 <p className="text-sm text-gray-600 dark:text-gray-400">Git, Github, Vercel, VSCode, Cursor</p>
               </div>
-              <div className="bg-white border border-black/10 dark:bg-gray-800 p-4 rounded-lg">
+              <div className="bg-white/95 border border-black/10 dark:bg-[#111622]/85 dark:border-white/10 backdrop-blur-md p-4 rounded-lg">
                 <h3 className="font-semibold mb-2">Design</h3>
                 <p className="text-sm text-gray-600 dark:text-gray-400">Figma, Responsive Design</p>
               </div>
-              <div className="bg-white border border-black/10 dark:bg-gray-800 p-4 rounded-lg">
+              <div className="bg-white/95 border border-black/10 dark:bg-[#111622]/85 dark:border-white/10 backdrop-blur-md p-4 rounded-lg">
                 <h3 className="font-semibold mb-2">AI & ML</h3>
                 <p className="text-sm text-gray-600 dark:text-gray-400">Scikit-learn, TensorFlow, Pandas, Numpy, Keras</p>
               </div>

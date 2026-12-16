@@ -66,7 +66,7 @@ export default function Projects() {
   const MAX_CHAR_LIMIT = 120;
 
   return (
-    <div className="bg-white/40 dark:bg-gray-900/40 text-black dark:text-white min-h-screen flex flex-col justify-between transition-colors duration-200">
+    <div className="bg-white/40 dark:bg-[#0b0e14]/35 text-black dark:text-white min-h-screen flex flex-col justify-between transition-colors duration-200">
       {/* Top link */}
       <BackToHome />
 
@@ -78,7 +78,7 @@ export default function Projects() {
           {loading ? (
             <Loader />
           ) : projects.length === 0 ? (
-             <p className="text-center text-gray-500">No projects to display.</p>
+             <p className="text-center text-gray-500 dark:text-gray-400">No projects to display.</p>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12 items-stretch">
               {projects.map((project) => {
@@ -92,7 +92,7 @@ export default function Projects() {
                 return (
                   <div 
                     key={project.$id} 
-                    className="bg-gray-100/90 dark:bg-gray-800/90 backdrop-blur-sm rounded-lg p-6 hover:shadow-xl transition-all duration-300 flex flex-col justify-between h-full border border-black/5 dark:border-white/5"
+                    className="bg-gray-100/90 dark:bg-[#111622]/85 backdrop-blur-md rounded-lg p-6 hover:shadow-xl transition-all duration-300 flex flex-col justify-between h-full border border-black/10 dark:border-white/10"
                   >
                     <div className="flex flex-col flex-1">
                       <h3 className="text-xl font-bold mb-3">{project.title}</h3>

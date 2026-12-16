@@ -5,7 +5,7 @@ import BackToHome from '../../components/BackToHome';
 
 export default function Resume() {
   return (
-    <div className="bg-white/40 dark:bg-gray-900/40 text-black dark:text-white min-h-screen flex flex-col justify-between transition-colors duration-200">
+    <div className="bg-white/40 dark:bg-[#0b0e14]/35 text-black dark:text-white min-h-screen flex flex-col justify-between transition-colors duration-200">
       {/* Top link */}
       <BackToHome />
 
@@ -16,7 +16,7 @@ export default function Resume() {
           
           <div className="space-y-8">
             {/* Contact Information */}
-            <section className="bg-white border border-black/10 p-3 dark:bg-gray-800 rounded-lg">
+            <section className="bg-white/95 border border-black/10 p-3 dark:bg-[#111622]/85 dark:border-white/10 backdrop-blur-md rounded-lg">
               <h2 className="text-2xl font-bold mb-4">Contact Information</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
@@ -36,7 +36,7 @@ export default function Resume() {
             </section>
 
             {/* Summary */}
-            <section className="bg-white border border-black/10 p-3 dark:bg-gray-800 rounded-lg">
+            <section className="bg-white/95 border border-black/10 p-3 dark:bg-[#111622]/85 dark:border-white/10 backdrop-blur-md rounded-lg">
               <h2 className="text-2xl font-bold mb-4">Professional Summary</h2>
               <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
                Software developer and AI/ML enthusiast, Passionate about building modern web/app and AI/ML solutions that solve real-world problems. Problem solver and quick learner. Resilient and adaptable.
@@ -98,7 +98,7 @@ export default function Resume() {
             </section> */}
 
             {/* Education */}
-            <section className="bg-white border border-black/10 p-3 dark:bg-gray-800 rounded-lg">
+            <section className="bg-white/95 border border-black/10 p-3 dark:bg-[#111622]/85 dark:border-white/10 backdrop-blur-md rounded-lg">
               <h2 className="text-2xl font-bold mb-4">Education</h2>
               
               <div className="space-y-4">
@@ -130,7 +130,7 @@ export default function Resume() {
             </section>
 
             {/* Skills */}
-            <section className="bg-white border border-black/10 p-3 dark:bg-gray-800 rounded-lg">
+            <section className="bg-white/95 border border-black/10 p-3 dark:bg-[#111622]/85 dark:border-white/10 backdrop-blur-md rounded-lg">
               <h2 className="text-2xl font-bold mb-4">Technical Skills</h2>
               
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

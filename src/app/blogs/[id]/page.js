@@ -48,7 +48,7 @@ export default function BlogDetail() {
   };
 
   return (
-    <div className="bg-white/40 dark:bg-gray-900/40 text-black dark:text-white min-h-screen flex flex-col justify-between transition-colors duration-200">
+    <div className="bg-white/40 dark:bg-[#0b0e14]/35 text-black dark:text-white min-h-screen flex flex-col justify-between transition-colors duration-200">
       {/* Top navigation link */}
       <div className="w-full text-center pt-6 text-xs text-gray-500 dark:text-gray-400">
         <a 
@@ -76,17 +76,17 @@ export default function BlogDetail() {
               </a>
             </div>
           ) : blog ? (
-            <article className="prose max-w-none bg-white text-gray-900 shadow-md p-8 md:p-12 mb-12">
-              <header className="mb-8 pb-4 border-b border-gray-200">
-                <span className="text-sm text-gray-500 block mb-2">
+            <article className="prose max-w-none bg-white/95 dark:bg-[#111622]/90 backdrop-blur-md border border-black/10 dark:border-white/10 text-gray-900 dark:text-gray-100 shadow-md p-8 md:p-12 mb-12">
+              <header className="mb-8 pb-4 border-b border-gray-200 dark:border-white/10">
+                <span className="text-sm text-gray-500 dark:text-gray-400 block mb-2">
                   {new Date(blog.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
                 </span>
-                <h1 className="text-3xl md:text-5xl font-bold leading-tight mb-2 text-gray-900">
+                <h1 className="text-3xl md:text-5xl font-bold leading-tight mb-2 text-gray-900 dark:text-white">
                   {blog.title}
                 </h1>
               </header>
 
-              <div className="text-gray-800 text-base md:text-lg leading-relaxed whitespace-pre-wrap font-sans">
+              <div className="text-gray-800 dark:text-gray-200 text-base md:text-lg leading-relaxed whitespace-pre-wrap font-sans">
                 {blog.content}
               </div>
             </article>
