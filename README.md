@@ -100,3 +100,27 @@ This Next.js version maintains the exact same visual design and functionality as
 ## License
 
 This project is open source and available under the MIT License. 
+
+## Certifications
+
+
+
+1. In your existing Appwrite database, create a collection named `certifications` with these required attributes.
+
+   | Attribute | Type |
+   | --- | --- |
+   | title | String (200) |
+   | issuer | String (150) |
+   | issued | Datetime |
+   | isPdf | Boolean |
+
+   Create a descending key index on `issued` for newest-first sorting.
+2. Use a dedicated storage bucket or reuse the images bucket if it supports all five extensions (`jpg`, `jpeg`, `png`, `webp`, `pdf`). Allow public reads on the collection and bucket. Restrict create, update and delete permissions to your admin account or team on both resources. Only upload certificates suitable for public viewing.
+3. Add the IDs to `.env.local` and your deployment environment alongside the existing Appwrite endpoint, project ID and database ID.
+
+   ```dotenv
+   NEXT_PUBLIC_APPWRITE_COLLECTION_CERTIFICATIONS=your_collection_id
+   NEXT_PUBLIC_APPWRITE_BUCKET_CERTIFICATIONS=your_bucket_id
+   ```
+
+   Omit the bucket variable to use `NEXT_PUBLIC_APPWRITE_BUCKET_IMAGES`. Restart the development server or rebuild the deployment after changing these settings.

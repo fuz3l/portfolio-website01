@@ -15,6 +15,7 @@ export default function AdminDashboard() {
                     { title: 'Life Updates', href: '/admin/life-updates', count: 'Manage' },
                     { title: 'Blogs', href: '/admin/blogs', count: 'Manage' },
                     { title: 'Projects', href: '/admin/projects', count: 'Manage' },
+                    { title: 'Certifications', href: '/admin/certifications', count: 'Manage' },
                     { title: 'Photography', href: '/admin/photography', count: 'Manage' },
                 ].map((item, idx) => (
                     <a key={idx} href={item.href} className="block p-6 bg-gray-800 rounded-xl border border-gray-700 hover:border-gray-500 transition-colors">

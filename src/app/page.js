@@ -19,6 +19,9 @@ export default function Home() {
           <a href="/projects" className="hover-gradient-text">
             Projects
           </a>
+          <a href="/certifications" className="hover-gradient-text">
+            Certifications
+          </a>
           <a href="/blogs" className="hover-gradient-text">
             Blogs
           </a>

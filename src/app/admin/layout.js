@@ -16,7 +16,7 @@ function AdminContent({ children }) {
         if (!loading && !user && pathname !== '/admin/login') {
             router.push('/admin/login');
         } else if (!loading && user && pathname === '/admin/login') {
-            router.push('/admin/dashboard');
+            router.push('/admin');
         }
     }, [user, loading, pathname, router]);
 
@@ -47,12 +47,13 @@ function AdminContent({ children }) {
             </button>
 
             {/* Sidebar Navigation */}
-            <nav className={`${mobileMenuOpen ? 'block' : 'hidden'} md:block md:w-64 border-r border-gray-800 p-6 flex flex-col gap-4`}>
+            <nav className={`${mobileMenuOpen ? 'flex' : 'hidden'} md:flex md:w-64 md:shrink-0 border-r border-gray-800 p-6 flex-col gap-4`}>
                 <h2 className="text-xl font-bold mb-8 text-gray-200">Admin Panel</h2>
                 <Link href="/admin" className="p-3 rounded-lg hover:bg-gray-800 transition-colors">Dashboard</Link>
                 <Link href="/admin/life-updates" className="p-3 rounded-lg hover:bg-gray-800 transition-colors">Life Updates</Link>
                 <Link href="/admin/blogs" className="p-3 rounded-lg hover:bg-gray-800 transition-colors">Blogs</Link>
                 <Link href="/admin/projects" className="p-3 rounded-lg hover:bg-gray-800 transition-colors">Projects</Link>
+                <Link href="/admin/certifications" className="p-3 rounded-lg hover:bg-gray-800 transition-colors">Certifications</Link>
                 <Link href="/admin/photography" className="p-3 rounded-lg hover:bg-gray-800 transition-colors">Photography</Link>
 
                 <div className="flex-grow flex items-end">

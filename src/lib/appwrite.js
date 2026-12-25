@@ -17,9 +17,11 @@ export const appwriteConfig = {
         lifeUpdates: process.env.NEXT_PUBLIC_APPWRITE_COLLECTION_LIFE_UPDATES || '',
         blogs: process.env.NEXT_PUBLIC_APPWRITE_COLLECTION_BLOGS || '',
         projects: process.env.NEXT_PUBLIC_APPWRITE_COLLECTION_PROJECTS || '',
+        certifications: process.env.NEXT_PUBLIC_APPWRITE_COLLECTION_CERTIFICATIONS || '',
         photography: process.env.NEXT_PUBLIC_APPWRITE_COLLECTION_PHOTOGRAPHY || '',
     },
     buckets: {
+        certifications: process.env.NEXT_PUBLIC_APPWRITE_BUCKET_CERTIFICATIONS || process.env.NEXT_PUBLIC_APPWRITE_BUCKET_IMAGES || '',
         images: process.env.NEXT_PUBLIC_APPWRITE_BUCKET_IMAGES || '',
     }
 };
